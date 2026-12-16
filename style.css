@@ -1,0 +1,324 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+   background: url("banner_hero_armor.png") center top/ 100% auto no-repeat;
+}
+
+#studio {
+    display: flex;
+    flex-direction: row;
+    position: sticky;
+    z-index: 1000;
+    top: 0;
+  background: linear-gradient(
+    90deg,
+    rgb(3 3 3) 0%,
+    rgb(3 3 3) 45%,
+    rgb(3 3 3 / 0.85) 52%,
+    rgb(3 3 3 / 0.6) 70%,
+    rgb(3 3 3 / 0.3) 85%,
+    rgb(3 3 3 / 0.15) 100%
+  );
+}        
+
+#op {
+  display: flex;
+    gap: clamp(1rem, 2vw, 2rem);
+    color:#f5f4f2;
+    justify-content: flex-end;
+    width: 100%;
+    box-sizing: border-box;
+    width: 60%;
+      margin-left: 9vw;
+
+}
+
+#opp {
+  display: flex;
+  gap: 5%;
+  font-family: "Wallpoet", sans-serif;
+  font-size: 1rem
+;
+}
+
+#op1:hover {
+    color: #ffa552;
+    text-shadow: 0 0 20px rgba(255, 247, 221, 0.79);
+}
+
+#op2:hover {
+    color: #ffa552;
+    text-shadow: 0 0 20px rgba(255, 247, 221, 0.79);
+}
+
+#op3:hover {
+    color: #ffa552;
+    text-shadow: 0 0 20px rgba(255, 247, 221, 0.79);
+}
+
+#op4:hover {
+    color: #ffa552;
+    text-shadow: 0 0 20px rgba(255, 247, 221, 0.79);
+}
+
+#op5:hover {
+    color: #ffa552;
+    text-shadow: 0 0 20px rgba(255, 247, 221, 0.79);
+}
+
+
+#ctt {background: linear-gradient(135deg, #f1e2bd 0%, #d4b06a 55%, #b8924a 100%);
+  color: #3a0a17;
+  border: 1px solid #f1e2bd;
+  border-radius: 999px;
+  padding: 6px 10px;
+  font-weight: 700;
+  white-space: nowrap;
+  height: 25%;
+}
+
+#ctt:hover {
+    transform: translateY(-3px);
+  box-shadow: 0 4px 16px rgba(212, 176, 106, 0.55);
+}
+
+#a1, #a2 {
+    font-family: "Limelight", sans-serif;
+    color: white;
+    margin-left: 10vw;
+    font-size: 4rem;
+    opacity: 70%;
+}
+
+#b1, #b2 {
+    font-family: "Limelight", sans-serif;
+    color: white;
+    margin-left: 10vw;
+    font-size: 1rem;
+    opacity: 70%;
+}
+
+#poster {
+    margin-top: clamp(1.5rem, 4vw, 4rem);
+}
+
+#s2 {
+   background: #fff;
+
+clip-path: polygon(
+    0 0,
+    59% 0,
+    59% 15%,
+    100% 15%,
+    100% 100%,
+    0 100%
+);
+min-height: 30rem;
+}
+
+#s2 > img {
+  clip-path: normal;
+  position: static;
+  display: block;
+  width: 72%;
+  height: auto;
+  margin: auto;
+}
+
+#s2ct, #s3ct {
+  display: flex
+}
+
+#i1, #s3i {
+  margin-top: clamp(2rem, 5vw, 5rem);
+}
+
+#s3 {
+  background: #292929;
+
+clip-path: polygon(
+    0 15%,
+    41% 15%,
+    41% 0,
+    100% 0,
+    100% 100%,
+    0 100%
+);
+
+margin-top: clamp(2rem, 9vw, 9rem);
+min-height: 30rem;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    overflow-x: clip;
+}
+
+#s2, #s3 {
+    width: 100%;
+    max-width: 100%;
+}
+
+#s3b {
+  margin-left: -4vw;
+  width: 35%;
+}
+
+#fim {
+    position: static;
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 2rem auto;
+  border-radius: 10%;
+}
+
+#af {
+      border-top-right-radius: 16px;
+    border-top-left-radius: 16px;
+}
+
+#pm {
+  display: none
+}
+
+@keyframes blurIn {
+  from { opacity: 0; filter: blur(12px); transform: translateY(10px); }
+  to   { opacity: 1; filter: blur(0); transform: translateY(0); }
+}
+#s1, #s2, #s3, #af, #studio, #poster {
+  Animation: blurIn 1s ease-out both;
+}
+
+@keyframes slideLeft {
+  from { opacity: 0; transform: translateX(-150px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+#s1, #poster
+ { Animation: slideLeft 1s cubic-bezier(0.16, 1, 0.3, 1) both; }
+
+@keyframes reveal {
+  from {
+    opacity: -5;
+    transform: translateY(-80px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.reveal {
+  animation: reveal 0.8s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+#i10m, #em, #pm {
+  display: none
+}
+
+@media (max-width: 768px) {
+  body {
+    background: url("banner_mobile_D_maior.png") center top/ 100% auto no-repeat;
+  }
+  #lg {
+    width: 35%
+  }
+  #studio {
+    display: flex;
+     gap: 0.5px;
+    flex-direction: column;
+    display: flex;
+  }
+  #opp {
+    font-size: 0.7rem;
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+    width: 100%;
+    margin-top: -9vw;
+  }
+  #ctt {
+    height: 45%
+  }
+  #b1, #b2 {
+    font-size: 1rem;
+    white-space: normal;
+    max-width: 40vw
+  }
+  #a1, #a2 {
+    font-size: 1.8rem;
+    white-space: normal;
+  }
+  #poster {
+    width: 110%
+  }
+  #s2 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex-direction: column;
+    align-items: center;
+  }
+  #s2 {
+    clip-path: polygon(
+       0 0,
+    100% 15%,
+    59% 15%,
+    100% 15%,
+    100% 100%,
+    0 100%
+    )
+  }
+  #s2ct {
+    display: flex;
+    flex-direction: column;
+  }
+  #i1, #i10 {
+    display: none
+  }
+  #i10m {
+    display: block !important;
+    width: 95%;
+    margin: 9rem auto 0;
+    position: relative;
+    z-index: 2;
+  }
+  #em {
+    display: block;
+    width: 85%;
+    margin: 1rem auto 0
+  }
+  #s3 {
+    clip-path: polygon( 
+   0 15%,
+    100% 0,
+    100% 100%,  
+    0 100% 
+    )
+  }
+  #s3ct {
+    display: flex;
+    flex-direction: column;
+  }
+  #s3i {
+    display: none !important
+  }
+  #pm {
+    display: block;
+    width: 95%;
+     margin: 9rem auto 0;
+    }
+  #s3b {
+    width: 100%
+  }
+  #fim {
+      display: block;
+  margin: 2rem auto;
+  width: 100%;
+  position: static;
+  height: auto
+  }
+}
