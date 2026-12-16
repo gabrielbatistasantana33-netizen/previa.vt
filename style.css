@@ -239,6 +239,7 @@ html, body {
     gap: 1rem;
     width: 100%;
     margin-top: -9vw;
+    margin-left: -6vw;
   }
   #ctt {
     height: 45%
